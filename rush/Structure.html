@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classical Starter - โลกแห่งดนตรีคลาสสิก</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">🎼 Classical Starter</div>
+        <ul class="nav-links">
+            <li><a href="#intro">ทำความรู้จัก</a></li>
+            <li><a href="#instruments">กลุ่มเครื่องดนตรี</a></li>
+            <li><a href="#playlist">เพลงแนะนำ</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header / Hero -->
+    <header class="hero">
+        <h1>เปิดประตูสู่โลกดนตรีคลาสสิก</h1>
+        <p>คู่มือเริ่มต้นสำหรับผู้ที่อยากรู้จักเครื่องดนตรีในวงออร์เคสตราและบทเพลงฟังง่าย</p>
+    </header>
+
+    <!-- Section 1: ทำความรู้จัก -->
+    <section id="intro" class="container">
+        <h2>1. วงออร์เคสตรา (Orchestra) คืออะไร?</h2>
+        <div class="intro-content">
+            <img src="https://unsplash.com" alt="วงออร์เคสตรากำลังบรรเลงดนตรี">
+            <div class="intro-text">
+                <p>วงออร์เคสตรา คือ วงดนตรีขนาดใหญ่ที่รวบรวมเครื่องดนตรีหลากหลายตระกูลมาบรรเลงร่วมกัน โดยมีวาทยกร (Conductor) เป็นผู้ควบคุมจังหวะและอารมณ์ของบทเพลง</p>
+                <p>เสน่ห์ของดนตรีคลาสสิกคือการสอดประสานของเสียงสูงและเสียงทุ้ม ที่สามารถถ่ายทอดเรื่องราวและอารมณ์ได้โดยไม่ต้องมีคำร้อง</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: ประเภทของเครื่องดนตรี + JS Toggle Fun Fact -->
+    <section id="instruments" class="container bg-alt">
+        <h2>2. ตระกูลเครื่องดนตรีหลัก</h2>
+        <div class="card-grid">
+            <!-- Card 1 -->
+            <div class="card">
+                <h3>🎻 เครื่องสาย (Strings)</h3>
+                <p>หัวใจหลักของวงออร์เคสตรา ให้เสียงที่นุ่มนวลและมีพลัง เช่น ไวโอลิน วิโอลา เชลโล และดับเบิลเบส</p>
+                <button class="toggle-btn" onclick="toggleFact('fact1')">อ่านเกร็ดความรู้</button>
+                <p id="fact1" class="fun-fact hidden">💡 รู้หรือไม่? สายของไวโอลินในสมัยโบราณทำมาจากลำไส้แกะ ก่อนจะเปลี่ยนมาใช้โลหะและวัสดุสังเคราะห์ในปัจจุบัน</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <h3>🎺 เครื่องเป่าทองเหลือง (Brass)</h3>
+                <p>ให้เสียงที่กังวาน ทรงพลัง และสง่างาม เช่น ทรัมเป็ต เฟรนช์ฮอร์น ทรอมโบน และทูบา</p>
+                <button class="toggle-btn" onclick="toggleFact('fact2')">อ่านเกร็ดความรู้</button>
+                <p id="fact2" class="fun-fact hidden">💡 รู้หรือไม่? ทูบา (Tuba) เป็นเครื่องเป่าทองเหลืองที่มีขนาดใหญ่และเสียงทุ้มต่ำที่สุดในวง หากคลี่ท่อออกมาจะยาวถึง 5 เมตร!</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <h3>🪈 เครื่องเป่าลมไม้ (Woodwinds)</h3>
+                <p>สร้างสีสันและเอกลักษณ์เฉพาะตัวให้บทเพลง เช่น ฟลูต โอโบ คลาริเน็ต และบาสซูน</p>
+                <button class="toggle-btn" onclick="toggleFact('fact3')">อ่านเกร็ดความรู้</button>
+                <p id="fact3" class="fun-fact hidden">💡 รู้หรือไม่? โอโบ (Oboe) เป็นเครื่องดนตรีที่ให้เสียงโน้ต "ลา" (A) เพื่อใช้เทียบเสียง (Tune) ให้กับเครื่องดนตรีทั้งวงก่อนเริ่มแสดง</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: เพลย์ลิสต์เริ่มต้น + JS Random Song Picker -->
+    <section id="playlist" class="container">
+        <h2>3. บทเพลงแนะนำสำหรับมือใหม่</h2>
+        <p>เลือกฟังไม่ถูกใช่ไหม? ลองกดปุ่มด้านล่างเพื่อให้ระบบสุ่มบทเพลงคลาสสิกที่ฟังง่ายและติดหูให้คุณ</p>
+        
+        <div class="random-box">
+            <button id="random-btn" class="primary-btn">🎲 สุ่มเพลงคลาสสิกแนะนำ</button>
+            <div id="song-result" class="song-result">
+                <h3 id="song-title">กดปุ่มด้านบนเพื่อเริ่มสุ่มเพลง!</h3>
+                <p id="song-desc"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>สร้างสรรค์โดยทีม Piscine Discovery - 42 Bangkok</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
