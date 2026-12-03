@@ -47,7 +47,15 @@ cat << 'EOF' > index.html
         }
         .logo { font-size: 1.3rem; font-weight: bold; color: var(--accent); }
         .nav-links { list-style: none; display: flex; align-items: center; gap: 1.5rem; }
-        .nav-links a { color: #ffffff; text-decoration: none; font-weight: 500; }
+        .nav-links a { color: #ffffff; text-decoration: none; font-weight: 500; transition: color 0.2s; }
+        .nav-links a:hover { color: var(--accent); }
+        .theme-btn, .toggle-btn, .primary-btn {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .theme-btn:hover, .toggle-btn:hover, .primary-btn:hover {
+            transform: scale(1.06);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
         .theme-btn {
             padding: 0.45rem 1rem; background-color: var(--accent); color: #1e2430;
             border: none; border-radius: 20px; font-weight: bold; cursor: pointer;
@@ -57,12 +65,12 @@ cat << 'EOF' > index.html
             color: #ffffff; text-align: center; padding: 4rem 1.5rem;
         }
         .hero h1 { font-size: 2.5rem; margin-bottom: 0.8rem; color: var(--accent); }
-        .container { padding: 4rem 10%; }
+        .container { padding: 4rem 6%; }
         .bg-alt { background-color: var(--bg-alt); }
         h2 { text-align: center; font-size: 1.8rem; margin-bottom: 2rem; color: var(--text-heading); }
         .intro-content { display: flex; align-items: center; gap: 2rem; }
         .intro-content img { width: 45%; border-radius: 10px; }
-        .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
         .card {
             background-color: var(--bg-card); padding: 1.5rem; border-radius: 10px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.08); border-top: 4px solid var(--accent);
