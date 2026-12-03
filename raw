@@ -70,7 +70,7 @@ cat << 'EOF' > index.html
         h2 { text-align: center; font-size: 1.8rem; margin-bottom: 2rem; color: var(--text-heading); }
         .intro-content { display: flex; align-items: center; gap: 2rem; }
         .intro-content img { width: 45%; border-radius: 10px; }
-        .card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+        .card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; align-items: start; }
         .card {
             background-color: var(--bg-card); padding: 1.5rem; border-radius: 10px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.08); border-top: 4px solid var(--accent);
