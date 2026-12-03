@@ -72,10 +72,20 @@ body {
     color: #ffffff;
     text-decoration: none;
     font-weight: 500;
+    transition: color 0.2s;
 }
 
 .nav-links a:hover {
     color: var(--accent);
+}
+
+.theme-btn, .toggle-btn, .primary-btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-btn:hover, .toggle-btn:hover, .primary-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
 .theme-btn {
@@ -102,7 +112,7 @@ body {
 }
 
 .container {
-    padding: 4rem 10%;
+    padding: 4rem 6%;
 }
 
 .bg-alt {
@@ -127,15 +137,11 @@ h2 {
     border-radius: 10px;
 }
 
-.intro-text p {
-    margin-bottom: 1rem;
-    font-size: 1.05rem;
-}
-
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 1.5rem;
+    align-items: start;
 }
 
 .card {
