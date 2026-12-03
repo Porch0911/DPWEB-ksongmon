@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Classical Starter - โลกแห่งดนตรีคลาสสิก</title>
+    <title>Classical 101 - โลกแห่งดนตรีคลาสสิก</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav class="navbar">
-        <div class="logo">🎼 Classical Starter</div>
+        <div class="logo">🎼 Classical 101</div>
         <ul class="nav-links">
             <li><a href="#intro">ทำความรู้จัก</a></li>
             <li><a href="#instruments">กลุ่มเครื่องดนตรี</a></li>
@@ -29,7 +29,7 @@
             <img src="https://unsplash.com" alt="วงออร์เคสตรากำลังบรรเลงดนตรี">
             <div class="intro-text">
                 <p>วงออร์เคสตรา คือ วงดนตรีขนาดใหญ่ที่รวบรวมเครื่องดนตรีหลากหลายตระกูลมาบรรเลงร่วมกัน โดยมีวาทยกร (Conductor) เป็นผู้ควบคุมจังหวะและอารมณ์ของบทเพลง</p>
-                <p>เสน่ห์ของดนตรีคลาสสิกคือการสอดประสานของเสียงสูงและเสียงทุ้ม ที่สามารถถ่ายทอดเรื่องราวและอารมณ์ได้โดยไม่ต้องมีคำร้อง</p>
+                <p>เสน่ห์ของดนตรีคลาสสิกคือการสอดประสานของเสียงเครื่องดนตรีที่ต่างชนิดกัน เเต่สามารถถ่ายทอดเรื่องราวและอารมณ์ได้โดยไม่ต้องมีคำร้อง</p>
             </div>
         </div>
     </section>
@@ -57,12 +57,19 @@
                 <button type="button" class="toggle-btn" onclick="toggleFact('fact3')">อ่านเกร็ดความรู้</button>
                 <p id="fact3" class="fun-fact hidden">💡 รู้หรือไม่? โอโบ (Oboe) เป็นเครื่องดนตรีที่ให้เสียงโน้ต "ลา" (A) เพื่อใช้เทียบเสียง (Tune) ให้กับเครื่องดนตรีทั้งวงก่อนเริ่มแสดง</p>
             </div>
+            
+            <div class="card">
+                <h3>🥁 เครื่องกระทบ (Percussions)</h3>
+                <p>เป็นตัวกำหนดจังหวะ สร้างสีสันเเละเอฟเฟกต์ต่างๆ เพื่อให้เพลงดูมีความยิ่งใหญ่ สง่างามเเละมีลูกเล่นที่มากขึ้น</p>
+                <button type="button" class="toggle-btn" onclick="toggleFact('fact3')">อ่านเกร็ดความรู้</button>
+                <p id="fact3" class="fun-fact hidden">💡 รู้หรือไม่? เครื่องกระทบ (Percussions) เป็นตระกูลเครื่องดนตรีที่เก่าแก่ที่สุดในโลก และมีความหลากหลายมากที่สุด เพราะเกิดเสียงได้จากการตี เคาะ เขย่า ถู หรือขูดวัสดุของแข็ง เช่น ไม้ โลหะ และหนังสัตว์</p>
+            </div>
         </div>
     </section>
 
     <section id="playlist" class="container">
         <h2>3. บทเพลงแนะนำสำหรับมือใหม่</h2>
-        <p>เลือกฟังไม่ถูกใช่ไหม? ลองกดปุ่มด้านล่างเพื่อให้ระบบสุ่มบทเพลงคลาสสิกที่ฟังง่ายและติดหูให้คุณ</p>
+        <p>เลือกฟังไม่ถูกใช่ไหมละ? ลองกดปุ่มด้านล่างเพื่อให้ระบบสุ่มบทเพลงคลาสสิกที่ฟังง่ายและติดหูให้คุณดูสิ</p>
         
         <div class="random-box">
             <button type="button" class="primary-btn" onclick="pickRandomSong()">🎲 สุ่มเพลงคลาสสิกแนะนำ</button>
@@ -74,7 +81,7 @@
     </section>
 
     <footer>
-        <p>สร้างสรรค์โดยทีม Piscine Discovery - 42 Bangkok</p>
+        <p>Made by ksongmon - Kritin Songmonseen</p>
     </footer>
 
     <script src="script.js"></script>
