@@ -114,9 +114,9 @@ cat << 'EOF' > index.html
     </header>
 
     <section id="intro" class="container">
-        <h2>1. วงออร์เคสตรา (Orchestra) คืออะไร?</h2>
+        <h2> วงออร์เคสตรา (Orchestra) คืออะไร?</h2>
         <div class="intro-content">
-            <img src="https://unsplash.com" alt="วงออร์เคสตรากำลังบรรเลงดนตรี">
+            <img src="https://images.squarespace-cdn.com/content/v1/5e56bddfe7d85e7c4f8b0af3/3f99ccd9-e5de-42e6-9c93-988d937897cb/DSC_8974+%281%29-min.jpg" alt="วงออร์เคสตรากำลังบรรเลงดนตรี">
             <div class="intro-text">
                 <p>วงออร์เคสตรา คือ วงดนตรีขนาดใหญ่ที่รวบรวมเครื่องดนตรีหลากหลายตระกูลมาบรรเลงร่วมกัน โดยมีวาทยกร (Conductor) เป็นผู้ควบคุมจังหวะและอารมณ์ของบทเพลง</p>
                 <p>เสน่ห์ของดนตรีคลาสสิกคือการสอดประสานของเสียงเครื่องดนตรีที่ต่างชนิดกัน เเต่สามารถถ่ายทอดเรื่องราวและอารมณ์ได้โดยไม่ต้องมีคำร้อง</p>
@@ -125,7 +125,7 @@ cat << 'EOF' > index.html
     </section>
 
     <section id="instruments" class="container bg-alt">
-        <h2>2. ตระกูลเครื่องดนตรีหลัก</h2>
+        <h2> ตระกูลเครื่องดนตรีหลัก</h2>
         <div class="card-grid">
             <div class="card">
                 <h3>🎻 เครื่องสาย (Strings)</h3>
@@ -151,14 +151,14 @@ cat << 'EOF' > index.html
             <div class="card">
                 <h3>🥁 เครื่องกระทบ (Percussions)</h3>
                 <p>เป็นตัวกำหนดจังหวะ สร้างสีสันเเละเอฟเฟกต์ต่างๆ เพื่อให้เพลงดูมีความยิ่งใหญ่ สง่างามเเละมีลูกเล่นที่มากขึ้น</p>
-                <button type="button" class="toggle-btn" onclick="toggleFact('fact3')">อ่านเกร็ดความรู้</button>
+                <button type="button" class="toggle-btn" onclick="toggleFact('fact4')">อ่านเกร็ดความรู้</button>
                 <p id="fact3" class="fun-fact hidden">💡 รู้หรือไม่? เครื่องกระทบ (Percussions) เป็นตระกูลเครื่องดนตรีที่เก่าแก่ที่สุดในโลก และมีความหลากหลายมากที่สุด เพราะเกิดเสียงได้จากการตี เคาะ เขย่า ถู หรือขูดวัสดุของแข็ง เช่น ไม้ โลหะ และหนังสัตว์</p>
             </div>
         </div>
     </section>
 
     <section id="playlist" class="container">
-        <h2>3. บทเพลงแนะนำสำหรับมือใหม่</h2>
+        <h2> บทเพลงแนะนำสำหรับมือใหม่</h2>
         <p>เลือกฟังไม่ถูกใช่ไหมละ? ลองกดปุ่มด้านล่างเพื่อให้ระบบสุ่มบทเพลงคลาสสิกที่ฟังง่ายและติดหูให้คุณดูสิ</p>
         
         <div class="random-box">
