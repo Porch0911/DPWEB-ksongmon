@@ -4,7 +4,7 @@ cat << 'EOF' > index.html
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Classical Starter - โลกแห่งดนตรีคลาสสิก</title>
+    <title>Classical 101 - โลกแห่งดนตรีคลาสสิก</title>
     <style>
         :root {
             --bg-main: #faf8f5;
