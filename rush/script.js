@@ -55,7 +55,7 @@ const songs = [
     {
         title: "Finlandia, Op. 26 - Jean Sibelius",
         desc: "เป็นเพลงสั้นๆ ที่มีหลากหลายอารมณ์รวมอยู่ในเพลงๆเดียว คล้ายกับภาพยนต์สั้นหนึ่งเรื่องเลยนะ"
-    },
+    }
 ];
 
 function pickRandomSong() {
