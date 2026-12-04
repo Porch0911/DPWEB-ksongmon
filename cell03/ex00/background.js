@@ -1,10 +1,10 @@
 const button = document.getElementById('changeColorBtn');
 
-function getRandomcolor() {
+function getRandomColor() {
   const r = Math.floor(Math.random() * 256);
   const g = Math.floor(Math.random() * 256);
   const b = Math.floor(Math.random() * 256);
-  return 'rgb(${r}, ${g}, ${b})';
+  return `rgb(${r}, ${g}, ${b})`;
 }
 
 button.addEventListener('click', function() {
