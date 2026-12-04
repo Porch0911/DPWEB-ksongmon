@@ -8,5 +8,5 @@ function getRandomcolor() {
 }
 
 button.addEventListener('click', function() {
-  document.body.stlye.backgroundColor = getRandomColor();
+  document.body.style.backgroundColor = getRandomColor();
 });
